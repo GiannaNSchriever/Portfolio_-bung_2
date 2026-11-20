@@ -1,0 +1,128 @@
+:root {
+  color-scheme: dark;
+  --hoehe-menue-und-footer: 2.667vw;
+  font-family: "letter-gothic-recast", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  background: #080808;
+  color: #e8e8e8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--hoehe-menue-und-footer);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #080808;
+}
+
+.site-header {
+  position: fixed;
+  z-index: 10;
+  inset: 0 0 auto;
+  height: var(--hoehe-menue-und-footer);
+  background: #080808;
+  border-bottom: 1px solid #252525;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 10px;
+  gap: 20%;
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
+.navigation a {
+  color: #f200ff;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 180ms ease;
+}
+
+.navigation a:hover,
+.navigation a:focus-visible {
+  color: #fff;
+}
+
+.navigation .brand {
+  margin-right: auto;
+}
+
+.intro {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: var(--hoehe-menue-und-footer);
+  background: #6a6a6a;
+  scroll-margin-top: var(--hoehe-menue-und-footer);
+}
+
+.work,
+.footer section {
+  scroll-margin-top: var(--hoehe-menue-und-footer);
+}
+
+.section-divider {
+  height: 38px;
+  border-bottom: 1px solid #4a2118;
+  margin-bottom: 12px;
+}
+
+.video-list {
+  display: grid;
+  gap: 2vw;
+}
+
+.video-list video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #080808;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  height: var(--hoehe-menue-und-footer);
+  align-items: center;
+  padding: 0 10px;
+  border-top: 1px solid #4a2118;
+  color: #bdbdbd;
+}
+
+.footer section {
+  min-width: 0;
+}
+
+.footer h2 {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+@media (max-width: 520px) {
+  .navigation {
+    gap: 20px;
+    padding-inline: 8px;
+    font-size: 9px;
+  }
+  .footer {
+    padding-inline: 8px;
+  }
+}
