@@ -114,7 +114,7 @@ body.info-open::before {
   z-index: 11;
   top: 50%;
   left: 50%;
-  width: min(80vw, 40rem);
+  width: min(80vw, 60ch);
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
   transform: translate(-50%, -50%);
@@ -123,7 +123,7 @@ body.info-open::before {
   color: var(--farbe-text-hell);
   text-align: center;
   font-family: "mrs-eaves-xl-serif", serif;
-  font-size: 1.5rem;
+  font-size: 0.75rem;
   font-style: normal;
   font-weight: 400;
   line-height: 1.45;
@@ -185,11 +185,6 @@ body.info-open::before {
 .video-list__link {
   display: block;
   width: 100%;
-}
-
-.video-list__link:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: -2px;
 }
 
 .photo-list {
