@@ -4,35 +4,105 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080808">
-    <title>Project — Gianna Schriever</title>
+    <title>Dare Your Dream — Gianna Schriever</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
-        <a href="#project">Project</a>
+        <a href="#project">Dare Your Dream</a>
         <a href="index.html#home">Home</a>
-        <a href="#about-me">About Me</a>
-        <a href="#about-me">Info</a>
+        <a href="about-me.html#project">About Me</a>
+        <details class="navigation__info">
+          <summary class="navigation__info-toggle">Info Text</summary>
+          <article class="info-panel">
+            <h2 class="info-panel__title">Dare Your Dream</h2>
+            <p>
+              Only 54% of the Swiss population are satisfied with their jobs.
+              The rest sit at their desks, dreaming of better days. They dream
+              without trying to turn those dreams into reality. Everyone has a
+              dream, big or small, that they might never fulfil. Why do some
+              people never try to make their dreams come true? What if all they
+              need is a little push? What could such a push look like? Dare to
+              Dream is a newspaper that uses individual facts and a loud,
+              punk-inspired design to make people reconsider what they actually
+              want out of life, and to give those who dare to dream a little
+              push towards making their dreams a reality.
+            </p>
+            <p class="info-panel__closing">Dare your dream!</p>
+          </article>
+        </details>
         <a href="#languages">Languages</a>
       </nav>
     </header>
 
     <main>
-      <section class="work" id="project" aria-label="Project">
-        <div class="photo-list">
+      <section class="work" id="project" aria-label="Dare Your Dream">
+        <div class="photo-list photo-list--video-format">
+          <video
+            class="photo-list__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-label="Dare Your Dream"
+          >
+            <source src="Data/Filme%20Farbe/DareYourDream_1.mp4" type="video/mp4">
+          </video>
           <img
             class="photo-list__bild"
-            src="Data/TrauDeinTraum_01.jpg"
-            alt="Rot-gelbe und graue typografische Gestaltung auf Papier"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_01.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 01"
             width="2362"
             height="1575"
           >
           <img
             class="photo-list__bild"
-            src="Data/TrauDeinTraum_01.jpg"
-            alt="Rot-gelbe und graue typografische Gestaltung auf Papier"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_02.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 02"
+            width="2362"
+            height="1575"
+            loading="lazy"
+          >
+          <img
+            class="photo-list__bild"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_04.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 04"
+            width="2362"
+            height="1575"
+            loading="lazy"
+          >
+          <img
+            class="photo-list__bild"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_05.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 05"
+            width="2362"
+            height="1575"
+            loading="lazy"
+          >
+          <img
+            class="photo-list__bild"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_06.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 06"
+            width="2362"
+            height="1575"
+            loading="lazy"
+          >
+          <img
+            class="photo-list__bild"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_07.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 07"
+            width="2362"
+            height="1575"
+            loading="lazy"
+          >
+          <img
+            class="photo-list__bild"
+            src="Data/Trau%20Dein%20Traum/TrauDeinTraum_09.jpg"
+            alt="Fotografie aus dem Projekt Trau Dein Traum, Bild 09"
             width="2362"
             height="1575"
             loading="lazy"
@@ -40,14 +110,11 @@
         </div>
       </section>
 
-      <footer class="footer">
-        <section id="languages">
-          <h2>Languages</h2>
-        </section>
-        <section id="about-me">
-          <h2>About Me</h2>
-        </section>
-      </footer>
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+        <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
+        <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
+        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+      </section>
     </main>
   </body>
 </html>
