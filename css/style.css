@@ -89,6 +89,7 @@ body.info-open::before {
   justify-self: end;
   align-self: center;
   pointer-events: auto;
+  position: relative;
 }
 
 .navigation__info-toggle {
@@ -128,6 +129,29 @@ body.info-open::before {
   font-weight: 400;
   line-height: 1.45;
   pointer-events: auto;
+}
+
+.navigation__info .info-panel {
+  position: absolute;
+  top: 0;
+  right: calc(100% + 1rem);
+  left: auto;
+  width: min(70vw, calc(126ch + 1rem));
+  transform: none;
+  padding: 0;
+  font-size: 0.8333rem;
+  text-align: left;
+  column-count: 1;
+}
+
+@media (min-width: 64rem) {
+  .navigation__info .info-panel {
+    right: calc(100% + 1rem);
+    left: calc(100% - 50vw + 1rem);
+    width: auto;
+    column-count: 2;
+    column-gap: 1rem;
+  }
 }
 
 .info-panel--standalone {
@@ -258,7 +282,7 @@ body.info-open::before {
   height: var(--hoehe-kontaktbalken);
   background: #000;
   text-align: center;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   line-height: 1;
 }
 
