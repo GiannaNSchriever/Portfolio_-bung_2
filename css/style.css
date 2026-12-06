@@ -136,10 +136,10 @@ body.info-open::before {
   color: var(--farbe-akzent);
   font: inherit;
   cursor: pointer;
-  transition: color 180ms ease;
 }
 
-.language-switch__button[aria-pressed="true"],
+html[lang="en"] .language-switch__button[data-language="en"],
+html[lang="de"] .language-switch__button[data-language="de"],
 .language-switch__button:hover,
 .language-switch__button:focus-visible {
   color: var(--farbe-text-hell);
