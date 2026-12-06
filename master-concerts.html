@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,36 +10,64 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">Master Concerts</a>
-        <a href="index.html#master-concerts">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#master-concerts"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">Master Concerts</h2>
             <p>
-              The graduates of the Lucerne School of Music will soon be
-              celebrating their graduation. For their finale, with their last
-              concerts, they will perform one last time in the familiar halls
-              before leaving the school and setting off into the music industry.
+              <span lang="en">
+                The graduates of the Lucerne School of Music will soon be
+                celebrating their graduation. For their finale, with their last
+                concerts, they will perform one last time in the familiar halls
+                before leaving the school and setting off into the music industry.
+              </span>
+              <span lang="de">
+                Die Absolvent:innen der Musikhochschule Luzern feiern bald
+                ihren Abschluss. Zum Finale, mit den letzten Konzerten,
+                konzertieren sie ein letztes Mal in den vertrauten Hallen,
+                bevor sie die Hochschule verlassen und in die Musikbranche
+                aufbrechen.
+              </span>
             </p>
             <p>
-              What does graduation sound like? What does graduation look like?
-              A graduation that is not only about joy. A graduation that goes
-              beyond the professional level. How do you bring music, graduation
-              and celebration together?
+              <span lang="en">
+                What does graduation sound like? What does graduation look like?
+                A graduation that is not only about joy. A graduation that goes
+                beyond the professional level. How do you bring music, graduation
+                and celebration together?
+              </span>
+              <span lang="de">
+                Wie klingt ein Abschluss? Wie sieht ein Abschluss aus? Ein
+                Abschluss, der nicht nur Freude auslösen wird. Ein Abschluss,
+                der nicht nur auf professioneller Ebene stattfindet. Wie
+                verbindet man Musik, Abschluss und das Festliche?
+              </span>
             </p>
             <p>
-              <em>Master Concerts</em> combines the festive with something
-              light. The liquids and glasses come together to create their own,
-              unmistakable visual melody. Individual, just like the graduates
-              themselves.
+              <span lang="en">
+                <em>Master Concerts</em> combines the festive with something
+                light. The liquids and glasses come together to create their own,
+                unmistakable visual melody. Individual, just like the graduates
+                themselves.
+              </span>
+              <span lang="de">
+                Master Concerts verbindet das Festliche mit etwas Leichtem. Die
+                Flüssigkeiten und Gläser ergeben somit eine eigene,
+                unvergleichliche visuelle Melodie. Individuell wie die
+                Absolvent:innen selbst.
+              </span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -119,10 +147,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

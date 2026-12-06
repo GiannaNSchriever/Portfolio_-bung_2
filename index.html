@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,23 +12,28 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation" aria-label="Hauptnavigation">
+      <nav class="navigation" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="#home">Gianna Schriever</a>
-        <a href="project.html#project">About Me/Contact</a>
-        <a href="#home">Home</a>
-        <a href="about-me.html#project">About Me</a>
-        <a href="#languages">Languages</a>
+        <a href="project.html#project" data-menu-title-en="About Me" data-menu-title-de="Über mich"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
+        <a href="#home"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
     <main>
-      <section class="work" id="home" aria-label="Ausgewählte Videos">
+      <section class="work" id="home" aria-label="Selected videos" data-aria-label-en="Selected videos" data-aria-label-de="Ausgewählte Videos">
         <div class="video-list" id="project">
           <a
             class="video-list__link"
             id="about-me"
             href="about-me.html#project"
-            aria-label="About Me öffnen"
+            aria-label="Open About Me"
+            data-aria-label-en="Open About Me"
+            data-aria-label-de="Über mich öffnen"
           >
             <video
               autoplay
@@ -37,7 +42,10 @@
               playsinline
               preload="auto"
               aria-label="Trailer"
-              data-menu-title="About Me/Contact"
+              data-aria-label-en="Trailer"
+              data-aria-label-de="Vorschau"
+              data-menu-title="About Me"
+              data-menu-title-de="Über mich"
               data-menu-href="about-me.html#project"
             >
               <source src="Data/Trailer-.mp4" type="video/mp4">
@@ -47,7 +55,9 @@
             class="video-list__link"
             id="dare-your-dream"
             href="project.html#project"
-            aria-label="Dare Your Dream öffnen"
+            aria-label="Open Dare Your Dream"
+            data-aria-label-en="Open Dare Your Dream"
+            data-aria-label-de="Dare Your Dream öffnen"
           >
             <video autoplay muted loop playsinline preload="auto" aria-label="Dare Your Dream" data-menu-title="Dare Your Dream">
               <source src="Data/DareYourDream_1.mp4" type="video/mp4">
@@ -57,7 +67,9 @@
             class="video-list__link"
             id="dare-your-dream-poster"
             href="dare-your-dream-poster.html#project"
-            aria-label="Dare Your Dream Poster öffnen"
+            aria-label="Open Dare Your Dream Poster"
+            data-aria-label-en="Open Dare Your Dream Poster"
+            data-aria-label-de="Dare Your Dream Poster öffnen"
           >
             <video
               autoplay
@@ -76,7 +88,9 @@
             class="video-list__link"
             id="just-around-the-corner"
             href="just-around-the-corner.html#project"
-            aria-label="Just Around The Corner öffnen"
+            aria-label="Open Just Around The Corner"
+            data-aria-label-en="Open Just Around The Corner"
+            data-aria-label-de="Just Around The Corner öffnen"
           >
             <video
               autoplay
@@ -95,7 +109,9 @@
             class="video-list__link"
             id="punk-pigeon"
             href="punk-pigeon.html#project"
-            aria-label="Punk Pigeon öffnen"
+            aria-label="Open Punk Pigeon"
+            data-aria-label-en="Open Punk Pigeon"
+            data-aria-label-de="Punk Pigeon öffnen"
           >
             <video
               autoplay
@@ -114,7 +130,9 @@
             class="video-list__link"
             id="ecoch"
             href="ecoch.html#project"
-            aria-label="ECOch öffnen"
+            aria-label="Open ECOch"
+            data-aria-label-en="Open ECOch"
+            data-aria-label-de="ECOch öffnen"
           >
             <video
               autoplay
@@ -133,7 +151,9 @@
             class="video-list__link"
             id="24h"
             href="24h.html#project"
-            aria-label="24h öffnen"
+            aria-label="Open 24h"
+            data-aria-label-en="Open 24h"
+            data-aria-label-de="24h öffnen"
           >
             <video
               autoplay
@@ -152,7 +172,9 @@
             class="video-list__link"
             id="master-concerts"
             href="master-concerts.html#project"
-            aria-label="Master Concerts öffnen"
+            aria-label="Open Master Concerts"
+            data-aria-label-en="Open Master Concerts"
+            data-aria-label-de="Master Concerts öffnen"
           >
             <video
               autoplay
@@ -171,7 +193,9 @@
             class="video-list__link"
             id="idol-rock"
             href="idol-rock.html#project"
-            aria-label="Idol Rock öffnen"
+            aria-label="Open Idol Rock"
+            data-aria-label-en="Open Idol Rock"
+            data-aria-label-de="Idol Rock öffnen"
           >
             <video
               autoplay
@@ -190,7 +214,9 @@
             class="video-list__link"
             id="jurakuna"
             href="jurakuna.html#project"
-            aria-label="JURAKUNA öffnen"
+            aria-label="Open JURAKUNA"
+            data-aria-label-en="Open JURAKUNA"
+            data-aria-label-de="JURAKUNA öffnen"
           >
             <video
               autoplay
@@ -209,7 +235,9 @@
             class="video-list__link"
             id="miau-miaou"
             href="miau-miaou.html#project"
-            aria-label="Miau!Miaou! öffnen"
+            aria-label="Open Miau!Miaou!"
+            data-aria-label-en="Open Miau!Miaou!"
+            data-aria-label-de="Miau!Miaou! öffnen"
           >
             <video
               autoplay
@@ -229,7 +257,7 @@
       <section class="contact-bar contact-bar--home" id="languages" aria-label="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

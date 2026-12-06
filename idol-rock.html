@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,41 +10,76 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">Idol Rock</a>
-        <a href="index.html#idol-rock">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#idol-rock"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">Idol Rock</h2>
             <p class="info-panel__lead">
-              My late great-uncle's old film camera was taken apart and turned
-              into an album cover and a typeface.
+              <span lang="en">
+                My late great-uncle's old film camera was taken apart and turned
+                into an album cover and a typeface.
+              </span>
+              <span lang="de">
+                Die alte Filmkamera meines verstorbenen Grossonkels wurde so
+                auseinandergenommen, dass daraus ein Albumcover und ein Font
+                entstanden.
+              </span>
             </p>
             <p>
-              Can you make a D out of an old film camera? How do I capture a
-              thousand buttons in a typeface? And how do I even come up with the
-              idea that the lens could be more than just an O?
+              <span lang="en">
+                Can you make a D out of an old film camera? How do I capture a
+                thousand buttons in a typeface? And how do I even come up with the
+                idea that the lens could be more than just an O?
+              </span>
+              <span lang="de">
+                Kann man aus einer alten Filmkamera ein D fertigen? Wie soll ich
+                die tausend Knöpfe in einem Schriftbild festhalten? Und wie
+                komme ich überhaupt darauf, dass die Linse nicht nur ein O sein
+                kann?
+              </span>
             </p>
             <p>
-              The camera was recreated as a full-scale technical illustration,
-              which was then taken apart again in the next step. Abstract shapes
-              began to emerge on their own, resembling letters.
+              <span lang="en">
+                The camera was recreated as a full-scale technical illustration,
+                which was then taken apart again in the next step. Abstract shapes
+                began to emerge on their own, resembling letters.
+              </span>
+              <span lang="de">
+                Die Kamera wurde als massstabsgetreue technische Illustration
+                umgesetzt, welche in einem nächsten Schritt wieder
+                auseinandergenommen wurde. Daraus entstanden von allein
+                abstrakte Formen, die Buchstaben glichen.
+              </span>
             </p>
             <p>
-              "Eyes Without a Face" by Billy Idol was the song assigned to me.
+              <span lang="en">"Eyes Without a Face" by Billy Idol was the song assigned to me.</span>
+              <span lang="de">«Eyes Without A Face» von Billy Idol war der Song, der mir zugewiesen wurde.</span>
             </p>
             <p class="info-panel__closing">
-              With a few final touches to the already letter-like shapes, an
-              old camera was transformed into an album cover for Billy Idol
-              and, in the final step, the loud, blocky typeface <em>Idol
-              Rock</em>.
+              <span lang="en">
+                With a few final touches to the already letter-like shapes, an
+                old camera was transformed into an album cover for Billy Idol
+                and, in the final step, the loud, blocky typeface <em>Idol
+                Rock</em>.
+              </span>
+              <span lang="de">
+                Mit ein paar letzten Schliffen an den bereits buchstabenartigen
+                Formen entstand aus einer alten Kamera ein Musikalbum-Cover für
+                Billy Idol und in einem letzten Schritt der laute, blockige
+                Font «Idol Rock».
+              </span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -125,10 +160,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

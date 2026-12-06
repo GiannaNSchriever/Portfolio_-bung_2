@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,50 +10,95 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">JURAKUNA</a>
-        <a href="index.html#jurakuna">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#jurakuna"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">JURAKUNA</h2>
             <p class="info-panel__lead">
-              Two years ago, a youth worker from the Oase in Küssnacht am Rigi,
-              a few of my friends and I founded the Küssnacht Youth Council.
+              <span lang="en">
+                Two years ago, a youth worker from the Oase in Küssnacht am Rigi,
+                a few of my friends and I founded the Küssnacht Youth Council.
+              </span>
+              <span lang="de">
+                Vor zwei Jahren gründeten ein Jugendarbeiter aus der Oase in
+                Küssnacht am Rigi, einige meiner Kollegen und ich den
+                Jugendrat Küssnacht.
+              </span>
             </p>
             <p>
-              The Youth Council allows young people and young adults between
-              the ages of 13 and 24 to organise their own charitable or
-              political projects. The Küssnacht Youth Council acts as a link
-              between young people and adults in the district. It provides a
-              space where different concerns raised by the district's young
-              people can be discussed and passed on.
+              <span lang="en">
+                The Youth Council allows young people and young adults between
+                the ages of 13 and 24 to organise their own charitable or
+                political projects. The Küssnacht Youth Council acts as a link
+                between young people and adults in the district. It provides a
+                space where different concerns raised by the district's young
+                people can be discussed and passed on.
+              </span>
+              <span lang="de">
+                Im Jugendrat können Jugendliche und junge Erwachsene im Alter
+                von 13 bis 24 Jahren eigene gemeinnützige oder politische
+                Projekte organisieren. Der Jugendrat Küssnacht stellt das
+                Bindeglied zwischen der Jugend und den Erwachsenen im Bezirk
+                dar. Im Jugendrat werden verschiedene Anliegen der Jugendlichen
+                aus dem Bezirk diskutiert und weitergeleitet.
+              </span>
             </p>
             <p>
-              How do you bring young people, a district consisting of three
-              different villages and politics together? How do you combine
-              three different coats of arms into one?
+              <span lang="en">
+                How do you bring young people, a district consisting of three
+                different villages and politics together? How do you combine
+                three different coats of arms into one?
+              </span>
+              <span lang="de">
+                Wie führt man Jugend, einen Bezirk bestehend aus drei
+                verschiedenen Dörfern und Politik zusammen? Wie fügt man drei
+                verschiedene Wappen zu einem zusammen?
+              </span>
             </p>
             <p>
-              The JURAKUNA logo consists of a fish, representing Immensee, a
-              leaf, representing Merlischachen, and half a cushion,
-              representing Küssnacht am Rigi. The angle between the two rows of
-              type represents Mount Rigi, towering above all three villages.
+              <span lang="en">
+                The JURAKUNA logo consists of a fish, representing Immensee, a
+                leaf, representing Merlischachen, and half a cushion,
+                representing Küssnacht am Rigi. The angle between the two rows of
+                type represents Mount Rigi, towering above all three villages.
+              </span>
+              <span lang="de">
+                Das Logo von JURAKUNA besteht aus dem Fisch, welcher für
+                Immensee steht, dem Blatt für Merlischachen und dem halben
+                Kissen für Küssnacht am Rigi. Der Winkel zwischen den beiden
+                Font-Reihen repräsentiert den Berg Rigi, der über allen drei
+                Dörfern thront.
+              </span>
             </p>
             <p>
-              The graffiti-like, youthful typeface was designed by Daniel
-              Dahinden, a member of the Youth Council, in collaboration with
-              me. The illustration of the sleeping, protesting fish was also
-              created as part of our collaboration.
+              <span lang="en">
+                The graffiti-like, youthful typeface was designed by Daniel
+                Dahinden, a member of the Youth Council, in collaboration with
+                me. The illustration of the sleeping, protesting fish was also
+                created as part of our collaboration.
+              </span>
+              <span lang="de">
+                Den sprayartigen, jugendlichen Font hat Daniel Dahinden,
+                Mitglied des Jugendrates, in Zusammenarbeit mit mir entworfen.
+                Ebenso stammt die Illustration des schlafenden,
+                demonstrierenden Fisches aus unserer Zusammenarbeit.
+              </span>
             </p>
             <p class="info-panel__closing">
-              That is exactly what the Youth Council is: coming together.
+              <span lang="en">That is exactly what the Youth Council is: coming together.</span>
+              <span lang="de">Genau das ist der Jugendrat: ein Zusammen.</span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -108,10 +153,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

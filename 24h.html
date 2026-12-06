@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,38 +10,66 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">24h</a>
-        <a href="index.html#24h">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#24h"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
-            <h2 class="info-panel__title">24h</h2>
+            <h2 class="info-panel__title"><span lang="en">24h</span><span lang="de">24h einer Kunstmanie</span></h2>
             <p class="info-panel__lead">
-              105 photographs, 15 stories, 24 hours, 1 book, 1 shared screenplay.
+              <span lang="en">105 photographs, 15 stories, 24 hours, 1 book, 1 shared screenplay.</span>
+              <span lang="de">105 Fotografien, 15 Geschichten, 24 Stunden, 1 Buch, 1 gemeinsames Drehbuch.</span>
             </p>
             <p>
-              A film represented entirely without moving images. The only thing
-              connecting the stories of the different fellow students is their
-              hourly sequence. A book in which independent stories and
-              photographs are brought together to form one whole.
+              <span lang="en">
+                A film represented entirely without moving images. The only thing
+                connecting the stories of the different fellow students is their
+                hourly sequence. A book in which independent stories and
+                photographs are brought together to form one whole.
+              </span>
+              <span lang="de">
+                Ein Film, der ganz ohne bewegte Bilder dargestellt wird. Das
+                Einzige, was die Geschichten der verschiedenen Mitlernenden
+                verbindet, ist ihre stündliche Abfolge. Ein Buch, in dem
+                unabhängige Erzählungen und Fotografien zu einem gemeinsamen
+                Ganzen zusammengeführt werden.
+              </span>
             </p>
             <p>
-              How do you represent a film without moving images? How do you
-              connect stories that are fundamentally different from one
-              another? And how do you bring all of this together with typography
-              and informal snippets of text?
+              <span lang="en">
+                How do you represent a film without moving images? How do you
+                connect stories that are fundamentally different from one
+                another? And how do you bring all of this together with typography
+                and informal snippets of text?
+              </span>
+              <span lang="de">
+                Wie stellt man einen Film ohne bewegte Bilder dar? Wie verbindet
+                man Geschichten, die sich grundlegend voneinander unterscheiden?
+                Und wie lässt sich all das mit Typografie und informellen
+                Kleinsttexten verbinden?
+              </span>
             </p>
             <p class="info-panel__closing">
-              The result is a publication strongly inspired by the aesthetics
-              of old films, providing a shared visual foundation for the work
-              of several designers.
+              <span lang="en">
+                The result is a publication strongly inspired by the aesthetics
+                of old films, providing a shared visual foundation for the work
+                of several designers.
+              </span>
+              <span lang="de">
+                Entstanden ist eine Publikation, die sich stark an der Ästhetik
+                alter Filme orientiert und den Arbeiten mehrerer Gestalter:innen
+                einen einheitlichen gestalterischen Boden bietet.
+              </span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -121,10 +149,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,38 +10,71 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">ECOch</a>
-        <a href="index.html#ecoch">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#ecoch"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">ECOch</h2>
             <p class="info-panel__lead">
-              Together with the pictorial mark <em>Satteschlange</em> by Sinah
-              Aregger and the logotype <em>ECOch</em> by Milena Webber, I created
-              the fictional supermarket chain ECOch.
+              <span lang="en">
+                Together with the pictorial mark <em>Satteschlange</em> by Sinah
+                Aregger and the logotype <em>ECOch</em> by Milena Webber, I created
+                the fictional supermarket chain ECOch.
+              </span>
+              <span lang="de">
+                Zusammen mit der Bildmarke Satteschlange von Sinah Aregger und
+                der Schriftmarke «ECOch» von Milena Webber kreierte ich die
+                fiktive Supermarktkette ECOch.
+              </span>
             </p>
             <p>
-              How do you bring two completely different concepts and visual
-              languages together without entirely abandoning either of the
-              original ideas?
+              <span lang="en">
+                How do you bring two completely different concepts and visual
+                languages together without entirely abandoning either of the
+                original ideas?
+              </span>
+              <span lang="de">
+                Wie fügt man zwei komplett verschiedene Konzepte und
+                Bildsprachen miteinander zusammen, ohne eines der beiden
+                ursprünglichen Motive ganz zu verwerfen?
+              </span>
             </p>
             <p>
-              ECOch is committed to reducing waste, operates sustainably and
-              recycles the little waste the company produces.
+              <span lang="en">
+                ECOch is committed to reducing waste, operates sustainably and
+                recycles the little waste the company produces.
+              </span>
+              <span lang="de">
+                ECOch setzt sich für die Vermeidung von Müll ein, handelt
+                ökologisch und recycelt den wenigen Abfall, den das Unternehmen
+                produziert.
+              </span>
             </p>
             <p class="info-panel__closing">
-              Based on these ideas and the two existing identities, I developed
-              the corporate design for ECOch. With its green colour and the
-              self-recycling snake, it fits perfectly into the fictional
-              supermarket chain's ecological concept.
+              <span lang="en">
+                Based on these ideas and the two existing identities, I developed
+                the corporate design for ECOch. With its green colour and the
+                self-recycling snake, it fits perfectly into the fictional
+                supermarket chain's ecological concept.
+              </span>
+              <span lang="de">
+                Ausgehend von diesen Begriffen und den beiden bereits
+                vorgegebenen Identitäten entwickelte ich das Corporate Design
+                ECOch. Mit seiner grünen Farbe und der sich selbst recycelnden
+                Schlange fügt es sich perfekt in das ökologische Konzept der
+                fiktiven Supermarktkette ein.
+              </span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -70,7 +103,7 @@
             preload="metadata"
             aria-label="ECOch, Video"
           >
-            <source src="Data/ECOch/ECOch.mp4" type="video/mp4">
+            <source src="Data/ECOch/ECOch_1.mp4" type="video/mp4">
           </video>
           <img
             class="photo-list__bild photo-list__bild--oben"
@@ -123,10 +156,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

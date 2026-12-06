@@ -22,6 +22,11 @@ html {
   scroll-behavior: smooth;
 }
 
+html[lang="en"] [lang="de"],
+html[lang="de"] [lang="en"] {
+  display: none;
+}
+
 body {
   margin: 0;
   min-width: 320px;
@@ -71,6 +76,32 @@ body.info-open::before {
 
 .navigation a:hover,
 .navigation a:focus-visible {
+  color: var(--farbe-text-hell);
+}
+
+.language-switch {
+  grid-column: 2;
+  grid-row: 3;
+  justify-self: end;
+  align-self: end;
+  display: flex;
+  gap: 0.25rem;
+  pointer-events: auto;
+}
+
+.language-switch__button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--farbe-akzent);
+  font: inherit;
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.language-switch__button[aria-pressed="true"],
+.language-switch__button:hover,
+.language-switch__button:focus-visible {
   color: var(--farbe-text-hell);
 }
 

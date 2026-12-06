@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,39 +10,71 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">Punk Pigeon</a>
-        <a href="index.html#punk-pigeon">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#punk-pigeon"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">Punk Pigeon</h2>
             <p class="info-panel__lead">
-              The brief was simple: Design cards that people might like, that
-              they could send to others, and make them colourful.
+              <span lang="en">
+                The brief was simple: Design cards that people might like, that
+                they could send to others, and make them colourful.
+              </span>
+              <span lang="de">
+                Der Auftrag lautete schlicht: Gestalte Karten, die Leuten
+                gefallen könnten, die man verschicken könnte, und mach sie bunt.
+              </span>
             </p>
             <p>
-              So what could stand out? How much humour does a design need to be
-              well received? And how can something be provocative without being
-              immediately recognisable as such?
+              <span lang="en">
+                So what could stand out? How much humour does a design need to be
+                well received? And how can something be provocative without being
+                immediately recognisable as such?
+              </span>
+              <span lang="de">
+                Was könnte also herausstechen? Wie viel Witz braucht ein Motiv,
+                damit es gut ankommt? Und wie kann etwas provokativ sein, ohne
+                dass man es auf den ersten Blick erkennt?
+              </span>
             </p>
             <p>
-              At the time, pigeons were all over the media. "They shit all over
-              our balconies", people said, and there was talk of reducing the
-              pigeon population in Swiss cities. Pigeons had become one of the
-              top topics in politics.
+              <span lang="en">
+                At the time, pigeons were all over the media. "They shit all over
+                our balconies", people said, and there was talk of reducing the
+                pigeon population in Swiss cities. Pigeons had become one of the
+                top topics in politics.
+              </span>
+              <span lang="de">
+                Zu dieser Zeit waren Tauben stark in den Medien. «Sie kacken
+                unsere Balkone voll», hiess es, und es wurde davon gesprochen,
+                den Taubenbestand in Schweizer Städten zu reduzieren. Tauben
+                waren eines der Top-Themen in der Politik.
+              </span>
             </p>
             <p class="info-panel__closing">
-              And so the Punk Pigeon Cards were born. A concept that started out
-              as a screen-printing project and was later adapted into a slightly
-              funnier and more minimal offset-printed version, which was also
-              produced in multiple copies.
+              <span lang="en">
+                And so the Punk Pigeon Cards were born. A concept that started out
+                as a screen-printing project and was later adapted into a slightly
+                funnier and more minimal offset-printed version, which was also
+                produced in multiple copies.
+              </span>
+              <span lang="de">
+                So entstanden die Punk Pigeon Cards. Ein Konzept, das im
+                Siebdruck entstand und anschliessend in einer etwas witzigeren
+                und reduzierteren Art als Offsetdruckversion umgesetzt und
+                mehrfach produziert wurde.
+              </span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -138,10 +170,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>

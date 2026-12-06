@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,48 +10,89 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navigation navigation--project" aria-label="Hauptnavigation">
+      <nav class="navigation navigation--project" aria-label="Main navigation" data-aria-label-en="Main navigation" data-aria-label-de="Hauptnavigation">
         <a class="brand" href="index.html#home">Gianna Schriever</a>
         <a href="#project">Miau!Miaou!</a>
-        <a href="index.html#miau-miaou">Home</a>
-        <a href="about-me.html#project">About Me</a>
+        <a href="index.html#miau-miaou"><span lang="en">Home</span><span lang="de">Startseite</span></a>
+        <a href="about-me.html#project"><span lang="en">About Me</span><span lang="de">Über mich</span></a>
         <details class="navigation__info">
-          <summary class="navigation__info-toggle">Info Text</summary>
+          <summary class="navigation__info-toggle"><span lang="en">Project info</span><span lang="de">Projektinfo</span></summary>
           <article class="info-panel">
             <h2 class="info-panel__title">Miau! Miaou!</h2>
             <p class="info-panel__lead">
-              "Miau! Miaou!" My colleague Tessa Tiettli and I actually heard
-              these words when, as on any other day, we were working on our
-              material in the Passage du Grand Cerf. This tragic story about
-              the cat stayed with me, even weeks later, when I was back home.
+              <span lang="en">
+                "Miau! Miaou!" My colleague Tessa Tiettli and I actually heard
+                these words when, as on any other day, we were working on our
+                material in the Passage du Grand Cerf. This tragic story about
+                the cat stayed with me, even weeks later, when I was back home.
+              </span>
+              <span lang="de">
+                «Miau! Miaou!» hörten meine Arbeitskollegin Tessa Tiettli und
+                ich tatsächlich, als wir wie jeden anderen Tag unser Material
+                in der Passage du Grand Cerf erarbeiten wollten. Diese
+                tragische Geschichte mit der Katze liess mich noch Wochen
+                später zu Hause nicht los.
+              </span>
             </p>
             <p>
-              How do I bring this true story together with all the material I
-              collected and created during twelve days in the Passage? How do I
-              connect this experience with all the other little details that
-              make the Passage and its inhabitants what they are?
+              <span lang="en">
+                How do I bring this true story together with all the material I
+                collected and created during twelve days in the Passage? How do I
+                connect this experience with all the other little details that
+                make the Passage and its inhabitants what they are?
+              </span>
+              <span lang="de">
+                Wie füge ich diese wahre Geschichte mit all dem Material
+                zusammen, das ich während zwölf Tagen in der Passage gesammelt
+                und kreiert habe? Wie verbinde ich dieses Erlebnis mit all den
+                anderen kleinen Details, die die Passage und ihre Bewohner so
+                ausmachen?
+              </span>
             </p>
             <p>
-              <em>Miau! Miaou!</em> is a bilingual children's book (German and
-              French) in which you take on the role of two tourists. It is a
-              book that can be read over and over again. Again and again, you
-              are faced with a decision: Do you go looking for the cat or
-              continue exploring the Passage? Even after reading it four times,
-              you still won't have experienced every possible path. There are
-              even three different endings.
+              <span lang="en">
+                <em>Miau! Miaou!</em> is a bilingual children's book (German and
+                French) in which you take on the role of two tourists. It is a
+                book that can be read over and over again. Again and again, you
+                are faced with a decision: Do you go looking for the cat or
+                continue exploring the Passage? Even after reading it four times,
+                you still won't have experienced every possible path. There are
+                even three different endings.
+              </span>
+              <span lang="de">
+                «Miau! Miaou!» ist ein zweisprachiges (Deutsch, Französisch)
+                Kinderbuch, in dem man die Rolle von zwei Touristen einnimmt
+                und das mehrmals gelesen werden kann. Denn immer wieder wird
+                man vor eine Entscheidung gestellt: Geht man die Katze suchen
+                oder erforscht man die Passage weiter? So hat man auch nach dem
+                vierten Mal Lesen noch nicht alle Wege erlebt. Es gibt sogar
+                drei Enden.
+              </span>
             </p>
             <p>
-              The overlapping of images and sketches creates a lively style,
-              and simply flicking through the book together with your child is
-              an experience in itself. The little door that can be opened even
-              gives the younger sibling something to play with.
+              <span lang="en">
+                The overlapping of images and sketches creates a lively style,
+                and simply flicking through the book together with your child is
+                an experience in itself. The little door that can be opened even
+                gives the younger sibling something to play with.
+              </span>
+              <span lang="de">
+                Durch die Überlagerung von Bildern und Skizzen entsteht ein
+                lebhafter Stil, und schon das gemeinsame Durchblättern mit dem
+                eigenen Kind lohnt sich. Die Tür, die man öffnen kann, bietet
+                selbst dem kleineren Geschwisterkind etwas zum Spielen.
+              </span>
             </p>
             <p class="info-panel__closing">
-              This children's book is based on true events.
+              <span lang="en">This children's book is based on true events.</span>
+              <span lang="de">Dieses Kinderbuch beruht auf wahren Begebenheiten.</span>
             </p>
           </article>
         </details>
-        <a href="#languages">Languages</a>
+        <div class="language-switch" role="group" aria-label="Language selection" data-aria-label-en="Language selection" data-aria-label-de="Sprachauswahl">
+          <button class="language-switch__button" type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button class="language-switch__button" type="button" data-language="de" aria-pressed="false" aria-label="Deutsch">DE</button>
+        </div>
       </nav>
     </header>
 
@@ -127,10 +168,10 @@
         </div>
       </section>
 
-      <section class="contact-bar contact-bar--project" id="languages" aria-label="Kontakt">
+      <section class="contact-bar contact-bar--project" id="languages" aria-label="Contact" data-aria-label-en="Contact" data-aria-label-de="Kontakt">
         <a class="contact-bar__item" href="mailto:gianna_schriever@sluz.ch">Mail</a>
         <a class="contact-bar__item" href="https://www.instagram.com/gianna.schriever/">Instagram</a>
-        <a class="contact-bar__item" href="impressum.html">Impressum</a>
+        <a class="contact-bar__item" href="impressum.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
       </section>
     </main>
   </body>
